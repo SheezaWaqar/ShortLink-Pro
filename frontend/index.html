@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShortLink Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+        <h1><i class="fa-solid fa-link"></i> ShortLink Pro</h1>
+
+        <p>
+            Convert long URLs into short, beautiful and shareable links.
+        </p>
+
+    </header>
+
+    <!-- URL Form -->
+
+    <section class="card">
+
+        <h2>Shorten Your URL</h2>
+
+        <div class="form-group">
+
+            <input
+                type="text"
+                id="originalUrl"
+                placeholder="Paste your long URL here..."
+            >
+
+            <button id="shortenBtn">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                Shorten URL
+            </button>
+
+        </div>
+
+        <div id="message"></div>
+
+    </section>
+
+    <!-- Result -->
+
+    <section class="card result-card" id="resultCard">
+
+        <h2>Your Short URL</h2>
+
+        <div class="result-box">
+
+            <input
+                type="text"
+                id="shortUrl"
+                readonly
+            >
+
+            <button id="copyBtn">
+
+                <i class="fa-regular fa-copy"></i>
+
+                Copy
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Stats -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-link"></i>
+
+            <h3 id="totalLinks">0</h3>
+
+            <p>Total Links</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <h3 id="totalClicks">0</h3>
+
+            <p>Total Clicks</p>
+
+        </div>
+
+    </section>
+
+    <!-- Table -->
+
+    <section class="card">
+
+        <div class="table-header">
+
+            <h2>Recent Shortened URLs</h2>
+
+            <button id="refreshBtn">
+
+                <i class="fa-solid fa-rotate-right"></i>
+
+                Refresh
+
+            </button>
+
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Original URL</th>
+
+                    <th>Short URL</th>
+
+                    <th>Clicks</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="urlTableBody">
+
+                <!-- Data from JavaScript -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+
+    <p>
+
+        Developed with ❤️ using HTML, CSS, JavaScript, Node.js & MySQL
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
